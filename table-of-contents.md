@@ -8,4 +8,6 @@
 
 [Page 4](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/page-4) - by: author's name
 
+[Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Resources)
+
 [home](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/)
