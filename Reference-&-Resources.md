@@ -1,3 +1,3 @@
 [How Did Windows Get Started](https://www.theguardian.com/technology/2014/oct/02/from-windows-1-to-windows-10-29-years-of-windows-evolution) - by: Samuel Gibbs
 
-The start of windows began in 1985, the year that technology was no longer perceived the same. In 1985, the CEO & Founder of "Microsoft" Bill Gates and his partner, the CO-Founder of Microsoft - Paul Allen launched a new company called "Microsoft" created a new operating system for computers which was known as "Windows". Their first program was named "MS-DOS", it was an operating system for x86 which was developed by Microsoft and was later then changed to "IBM PC DOS" to what we know today as "Windows". 
+
