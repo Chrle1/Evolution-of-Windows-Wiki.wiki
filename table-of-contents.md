@@ -1,6 +1,6 @@
 # Table Of Contents
 
-[How Did Windows Start?](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/page-1) - by: Samuel Gibbs
+[How Did Windows Start?](https://www.theguardian.com/technology/2014/oct/02/from-windows-1-to-windows-10-29-years-of-windows-evolution) - by: Samuel Gibbs
 
 [Page 2](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/page-2) - by: author's name
 
