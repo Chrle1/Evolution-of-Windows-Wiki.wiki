@@ -1,6 +1,6 @@
 # Table Of Contents
 
-[How Did Windows Start?](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources) - by: Samuel Gibbs
+[How Did Windows Start?](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/How-Did-Window-Start) - by: Samuel Gibbs
 
 [How Windows 95 changed the world](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/How-Windows-95-changed-the-world) - by: Daniela Cubreacov
 
