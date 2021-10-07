@@ -1,1 +1,1 @@
-How windows 8 was a failure(https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/How-Windows-8-was-a-failure)
+How windows 8 was a failure[https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/How-Windows-8-was-a-failure]
