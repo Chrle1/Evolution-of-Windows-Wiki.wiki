@@ -10,4 +10,4 @@
 
 [Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)
 
-[home](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/)
+[Home Page](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/)
