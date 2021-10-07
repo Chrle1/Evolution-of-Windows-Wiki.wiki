@@ -1,1 +1,1 @@
-Daniela's Topic
+![Here is a picture](https://picsum.photos/id/237/200/300)Daniela's Topic
