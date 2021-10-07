@@ -1,1 +1,0 @@
-[Who Invented Windows 7](https://www.sagiss.com/small_business_technology_blog/brief-history-of-windows-7):Jashanpreet Singh
