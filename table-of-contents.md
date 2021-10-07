@@ -1,6 +1,6 @@
 # Table Of Contents
 
-[Page 1](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/page-1) - by: author's name
+[How Did Windows Start?](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/page-1) - by: Samuel Gibbs
 
 [Page 2](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/page-2) - by: author's name
 
