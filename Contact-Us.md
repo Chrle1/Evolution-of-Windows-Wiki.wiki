@@ -7,6 +7,8 @@ Charlie Khoy
 * Khoy_1@yahoo.com
 
 Jashanpreet Singh
+* E-mail Adress:jsingh@sea.yearup.org
+*[LinkedIn](jsingh@sea.yearup.org)
 
 
 
