@@ -11,3 +11,5 @@
 [Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)
 
 [Home Page](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/)
+
+[Contact Us](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/contact-us)
