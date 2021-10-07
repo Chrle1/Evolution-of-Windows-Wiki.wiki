@@ -2,7 +2,7 @@
 
 [How Did Windows Start?](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources) - by: Samuel Gibbs
 
-[Page 2](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/page-2) - by: author's name
+[How Windows 95 changed the world](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/How-Windows-95-changed-the-world) - by: Daniela Cubreacov
 
 [Page 3](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/page-3) - by: author's name
 
