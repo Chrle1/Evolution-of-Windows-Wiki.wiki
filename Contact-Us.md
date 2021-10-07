@@ -1,5 +1,5 @@
 # Author's Contact Information
- Daniela Cubreacov
+_** Daniela Cubreacov**_
 * E-mail Adress:1daniela.cubreacov@gmail.com 
 * [LinkedIn](linkedin.com/in/daniela-cubreacov-631812222)
 
