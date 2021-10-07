@@ -6,6 +6,7 @@
 Charlie Khoy
 * Khoy_1@yahoo.com
 
+Jashanpreet Singh
 
 
 [Table of Contents](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/table-of-contents)
