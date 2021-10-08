@@ -15,6 +15,6 @@ In 2012 the company released Windows 8, which offered a start screen with applic
 -Fast performance on Startup time, Shutdown Time, Browsing, Multimedia, and Data Transfer(Windows 8)
 Needs updates on compatibility with apps and programs(Windows 7)
 Needs fewer updates on compatibility with apps and programs(Windows 8)
- _TO FIND MORE DETAILS TO GO THIS LINK_
+  (To find more details - click **[Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)**)
 
 
