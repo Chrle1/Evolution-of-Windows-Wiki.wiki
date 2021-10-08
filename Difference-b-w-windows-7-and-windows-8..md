@@ -6,7 +6,7 @@
 ->It was released to manufacturing on July 22, 2009, and became generally available on October 22, 2009.
 In 2012 the company released Windows 8, which offered a start screen with applications appearing as tiles on a grid.
 
--> There are some difference bw windows 7 & windows 8:-
+###  There are some difference bw windows 7 & windows 8:-
 -Lacks touch screen capabilities(Windows 7)
 -Good touch screen experience(Windows 8)
 -Startup Screen: Menu + Icons(Windows 7)
