@@ -13,7 +13,8 @@ In 2012 the company released Windows 8, which offered a start screen with applic
 -Startup Screen: Charms Bar + Tiles(Windows 8)
 -Fast Performance on 3D mark(to find out the performance of a computer's 3D graphic rendering and CPU workload processing capabilities. ... Many versions of 3DMark have been released since 1998.)  (Windows 7)
 -Fast performance on Startup time, Shutdown Time, Browsing, Multimedia, and Data Transfer(Windows 8)
-Needs updates on compatibility with apps and programs(Windows 7) _TO FIND MORE DETAILS TO GO THIS LINK_
+Needs updates on compatibility with apps and programs(Windows 7)
 Needs fewer updates on compatibility with apps and programs(Windows 8)
+ _TO FIND MORE DETAILS TO GO THIS LINK_
 
 
