@@ -2,7 +2,7 @@
 <p><img src="https://news-cdn.softpedia.com/images/news2/The-Start-Menu-Battle-Windows-7-vs-Windows-9-459539-2.jpg" style="width:500px; height:500px;"></p>
 
                                                           
-## Released date windows 7 & windows 8.
+## Released dates windows 7 & windows 8.
 ->It was released to manufacturing on July 22, 2009, and became generally available on October 22, 2009.
 In 2012 the company released Windows 8, which offered a start screen with applications appearing as tiles on a grid.
 
