@@ -1,19 +1,17 @@
 # Difference b/w windows 7 and windows 8.
 <p><img src="https://news-cdn.softpedia.com/images/news2/The-Start-Menu-Battle-Windows-7-vs-Windows-9-459539-2.jpg" style="width:500px; height:500px;"></p>
 
-* *                                                           
-Released date windows 7 & windows 8.
+                                                          
+## Released date windows 7 & windows 8.
 ->It was released to manufacturing on July 22, 2009, and became generally available on October 22, 2009.
 In 2012 the company released Windows 8, which offered a start screen with applications appearing as tiles on a grid.
 
-    -> There are some difference bw windows 7 & windows 8:-
+-> There are some difference bw windows 7 & windows 8:-
 -Lacks touch screen capabilities(Windows 7)
 -Good touch screen experience(Windows 8)
 -Startup Screen: Menu + Icons(Windows 7)
 -Startup Screen: Charms Bar + Tiles(Windows 8)
--Fast Performance on 3D mark(to find out the performance of a computer's 3D graphic rendering and CPU workload 
-
-processing capabilities. ... Many versions of 3DMark have been released since 1998.)  (Windows 7)
+-Fast Performance on 3D mark(to find out the performance of a computer's 3D graphic rendering and CPU workload processing capabilities. ... Many versions of 3DMark have been released since 1998.)  (Windows 7)
 -Fast performance on Startup time, Shutdown Time, Browsing, Multimedia, and Data Transfer(Windows 8)
 Needs updates on compatibility with apps and programs(Windows 7)
 Needs fewer updates on compatibility with apps and programs(Windows 8)
