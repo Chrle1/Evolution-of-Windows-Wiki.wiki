@@ -20,7 +20,7 @@ In 2012 the company released Windows 8, which offered a start screen with applic
 * Needs updates on compatibility with apps and programs(Windows 7)
 * Needs fewer updates on compatibility with apps and programs(Windows 8)
 
--> To sum up everything that was stated so far, we can say that Windows 8 is faster than Windows 7 in some aspects such as:
+ To sum up, everything that was stated so far, we can say that Windows 8 is faster than Windows 7 in some aspects such as:
  startup time, shut down time, wake up from sleep, multimedia performance, transferring large files, and Microsoft excel performance. But it is slower in 3D graphic performance and high-resolution gaming.
 
   (To find more details - click **[Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)**)
