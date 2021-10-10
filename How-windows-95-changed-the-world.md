@@ -7,7 +7,7 @@
 
 
 
- ##  _**Here are six-way Windows 95 changed the world:**_
+ ##  _**Here are six ways Windows 95 changed the world:**_
 
 
 **1. 	The Start button and taskbar**  <img src="https://news-cdn.softpedia.com/images/news2/Windows-Start-Button-is-14-Years-Old-as-Is-Windows-95-3.png" alt="alt text" align="right" width=300>
