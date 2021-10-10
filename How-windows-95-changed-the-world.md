@@ -11,7 +11,7 @@
 **1. 	The Start button and taskbar**
 
 To start and shut down your computer, you would use the same button. The taskbar was a feature that would let you see all the open tabs at the bottom of your screen, which was an important way for the users to keep track of what was running.
-	https://news-cdn.softpedia.com/images/news2/Window…art-Button-is-14-Years-Old-as-Is-Windows-95-3.png
+	
 <img src="https://news-cdn.softpedia.com/images/news2/Window…art-Button-is-14-Years-Old-as-Is-Windows-95-3.png" alt="alt text" align="right" width=200>
 
 
