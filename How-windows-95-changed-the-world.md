@@ -20,6 +20,8 @@ To start and shut down your computer, you would use the same button. The taskbar
 
 Significant was the switch to 32-bit support, and you could also give files and folders 255 character names. Of course, Windows 95 was also significant for gaming, and it was a part of the reason why Microsoft was able to build a reputation as a gaming platform.
 
+**3. Accessing the internet**
+
 
 It made it easier for its users to get online. Until that time, you had to get a winsock.dll to surf the net, which most people wouldn't want to do.
 
