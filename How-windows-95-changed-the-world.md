@@ -6,7 +6,7 @@
 
 
 
-  _**Here are six-way Windows 95 changed the world:**_
+ ##  _**Here are six-way Windows 95 changed the world:**_
 
 **1. 	The Start button and taskbar**
 
