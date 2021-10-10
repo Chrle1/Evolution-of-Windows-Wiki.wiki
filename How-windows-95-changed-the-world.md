@@ -23,7 +23,9 @@ Significant was the switch to 32-bit support, and you could also give files and 
 
 It made it easier for its users to get online. Until that time, you had to get a winsock.dll to surf the net, which most people wouldn't want to do.
 
-**4.	Syncing things before Dropbox**
+**4.	Syncing things before Dropbox** 
+<img src="https://i.pinimg.com/originals/59/2c/b4/592cb494526fb5de0c6d2bb13c75819b.png" alt="alt text" width=100>
+
 
 The Windows Briefcase allowed you to copy files to it, which would be kept synced.
 
