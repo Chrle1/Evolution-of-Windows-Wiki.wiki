@@ -1,4 +1,4 @@
-# Difference between windows 7 and windows 8.
+
 <p align= "center"><img src="https://news-cdn.softpedia.com/images/news2/The-Start-Menu-Battle-Windows-7-vs-Windows-9-459539-2.jpg" width= "700px" height="300px"/></p>
 
                                                           
