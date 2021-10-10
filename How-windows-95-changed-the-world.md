@@ -1,5 +1,6 @@
-    
-  In 1995 Microsoft developed and released Windows 95. An operating system that would change the way people view, perceive, and use their computers. Even though it wasn't the first Windows released on the market, it was the one that featured significant improvements over its predecessor, most notably in the graphical user interface and in its simplified plug-in-play features. The software worked with almost all the hardware on the market, and it was released with impeccable timing.
+ 
+  In 1995 Microsoft developed and released Windows 95. An operating system that would change the way people view, perceive, and use their computers. Even though it wasn't the first Windows released on the market, it was the one that featured significant improvements over its predecessor, most notably in the graphical user interface and in its simplified plug-in-play features. The software worked with almost all the hardware on the market, and it was released with impeccable timing.  
+
 <p align="center">
 <img src="https://1.bp.blogspot.com/-y_g6m8TpPhg/VdskvEotntI/AAAAAAADjFg/3T1HSvUw4eo/s1600/win95_.jpg" alt="alt text" width=500>
 <p>
