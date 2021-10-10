@@ -5,14 +5,19 @@
 
 **1. 	The Start button and taskbar**
 To start and shut down your computer, you would use the same button. The taskbar was a feature that would let you see all the open tabs at the bottom of your screen, which was an important way for the users to keep track of what was running.
+
 **2.	A true operating system**
 Significant was the switch to 32-bit support, and you could also give files and folders 255 character names. Of course, Windows 95 was also significant for gaming, and it was a part of the reason why Microsoft was able to build a reputation as a gaming platform.
+
 **3.	Accessing the internet**
 It made it easier for its users to get online. Until that time, you had to get a winsock.dll to surf the net, which most people wouldn't want to do.
+
 **4.	Syncing things before Dropbox**
 The Windows Briefcase allowed you to copy files to it, which would be kept synced.
+
 **5.	User profile**
 This feature gave users at home the option to have a customized setup for each person in their house.
+
 **6.	Plug and Play**
 It meant that Windows could detect compatible hardware and install software automatically or by prompting you to put in a driver disk.
  
