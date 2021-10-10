@@ -3,6 +3,7 @@
 
 ![Widows 95](https://1.bp.blogspot.com/-y_g6m8TpPhg/VdskvEotntI/AAAAAAADjFg/3T1HSvUw4eo/s1600/win95_.jpg)
 
+<img src="https://github.com/kyrrahnork/IT115-wiki-assignment/blob/main/splash.jpg" alt="alt text" width=100>
 
   _**Here are six-way Windows 95 changed the world:**_
 
