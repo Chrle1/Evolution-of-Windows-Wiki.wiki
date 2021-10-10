@@ -39,4 +39,5 @@ This feature gave users at home the option to have a customized setup for each p
 
 It meant that Windows could detect compatible hardware and install software automatically or by prompting you to put in a driver disk.
  
-   Today, after 26 years, no one uses Windows 95, but we can all agree that it was an OS that changed the way people at home view computers. It was more simplified and accessible, suitable for multitasking, and helped you sync all your important files.
+   Today, after 26 years, no one uses Windows 95, but we can all agree that it was an operating system that changed the way normal people view computers. It was more simplified and accessible, suitable for multitasking, and helped you sync all your important files. 
+For more information, you can easily access our Reference and Resurse page. 
