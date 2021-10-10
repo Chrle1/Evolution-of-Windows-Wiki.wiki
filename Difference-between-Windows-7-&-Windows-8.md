@@ -19,6 +19,9 @@ In 2012 the company released Windows 8, which offered a start screen with applic
 
 * Needs updates on compatibility with apps and programs(Windows 7)
 * Needs fewer updates on compatibility with apps and programs(Windows 8)
+
+***At the end we concluded that Windows 8 is faster than Windows 7 in some aspects such as startup time, shut down time, wake up from sleep, multimedia performance, transferring large file and Microsoft excel performance but it is slower in 3D graphic performance and high resolution gaming .
+
   (To find more details - click **[Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)**)
 
 
