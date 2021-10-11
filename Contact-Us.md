@@ -5,7 +5,7 @@
 * [LinkedIn](linkedin.com/in/daniela-cubreacov-631812222)
 
 **Charlie Khoy**
-* E-mail ADdress: Khoy_1@yahoo.com
+* E-mail Address: Khoy_1@yahoo.com
 
 **Jashanpreet Singh**
 * E-mail Address: jsingh@sea.yearup.org
