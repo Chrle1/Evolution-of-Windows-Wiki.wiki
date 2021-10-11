@@ -12,10 +12,9 @@
 * [LinkedIn](https://www.linkedin.com/in/jashanpreet-singh-1532b1215/)
 
 
-
 **Delina Abraham**
 * E-mail Address: dabraham@sea.yearup.org
-* [LinkedIn] (https://www.linkedin.com/in/delina-abraham-a1751a196/)
+* [LinkedIn](https://www.linkedin.com/in/delina-abraham-a1751a196/)
 
 
 
