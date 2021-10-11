@@ -1,7 +1,7 @@
 
 
 
-<p align= "center"><img src="https://www.logolynx.com/topic/all+windows#&gid=1&pid=1" width= "700px" height="300px"/></p>
+<p align= "center"><img src=https://www.logolynx.com/images/logolynx/65/65496f217e951b6b53ee90d6123e2dbb.jpeg width= "500px" height="300px"/></p>
 
 Welcome to the "Evolution of Windows"
 
