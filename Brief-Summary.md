@@ -1,1 +1,1 @@
-The evolution of windows since 
+In 1975, Bill Gates and Paul Allen founded "Microsoft", a company that makes computer software. 
