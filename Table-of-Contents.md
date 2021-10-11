@@ -6,7 +6,7 @@
 
 [Difference B/w Windows 7 & Windows 8](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Difference-between-Windows-7-&-Windows-8) - by: Jashanpreet Singh
 
-[Windows 10](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/How-Windows-8-was-a-failure) - by: Delina A
+[Windows 10](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/How-Windows-8-was-a-failure) - by: Delina Abraham
 
 [Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)
 
