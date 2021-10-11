@@ -1,7 +1,6 @@
 Welcome to the "Evolution of Windows"
 
-It doesn't have to be a link. We should write the summary here! So that when someone opens our wiki, he can see what it is about, not only links. We can also put a few pictures and stuff.
-
+Bill Gates and Paul Allen founded “Microsoft”, a company that makes computer software, in Albuquerque, New Mexico in 1975. Both founders were committed to their new company, Gates left Harvard University and Allen quit his job as a programmer in Boston. By 1979, the company had relocated to Bellevue, Washington 
 
 [Table of Contents](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/table-of-contents)
 
