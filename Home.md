@@ -1,5 +1,5 @@
 
-<p align= "center"><img src="https://www.deviantart.com/randomperson1146/art/Windows-Evolution-814887911" width= "700px" height="300px"/></p>
+<p align= "center"><img src="https://www.logolynx.com/topic/all+windows#&gid=1&pid=1" width= "700px" height="300px"/></p>
 
 Welcome to the "Evolution of Windows"
 
