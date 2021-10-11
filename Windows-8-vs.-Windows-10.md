@@ -16,7 +16,7 @@ Their were a lot of changes on Windows 8 that were unfamiliar and uncomfortable 
 
 
 
-<b><size=15>Windows 10:</b></size=15>
+<b><size=15>Windows 10:</b></size>
 
 The latest Windows version released, Windows 10, was released in 2015 and more popular among users than the previous version. Windows 15 ditched the controversial features that were in Windows 8 - while keeping the features that were more user friendly. 
 
