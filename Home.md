@@ -1,10 +1,7 @@
 
 
 
-<p align="center">
-<img src="https://www.logolynx.com/topic/all+windows#&gid=1&pid=1" alt="alt text" width=600>
-<p>
-
+<p align= "center"><img src="https://www.logolynx.com/topic/all+windows#&gid=1&pid=1" width= "700px" height="300px"/></p>
 
 Welcome to the "Evolution of Windows"
 
