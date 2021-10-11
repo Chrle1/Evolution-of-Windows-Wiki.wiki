@@ -6,4 +6,4 @@
 
  - The first Windows was Microsoft's first attempt at their graphical user interface which was a 16-bit surface. Fast-forwarding to Windows 10- On 30, September 2014 Microsoft launched a beta test for testers. The test was Microsoft's way of turning things around to bring back the start menu, to keep things more balanced & maintained for the regular desktop users but Microsoft didn't officially release Windows 10 to the public until 29, July 2015. 
 
-(To learn more - click the **[Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)** page.)
+(To learn more - click the **[Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)** page.) 
