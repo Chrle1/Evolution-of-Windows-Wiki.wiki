@@ -1,4 +1,5 @@
-https://jeewanthalahiru.medium.com/evolution-of-windows-os-f60f48d7351f
+
+<p align= "center"><img src="https://jeewanthalahiru.medium.com/evolution-of-windows-os-f60f48d7351f.jpg" width= "700px" height="300px"/></p>
 
 Welcome to the "Evolution of Windows"
 
