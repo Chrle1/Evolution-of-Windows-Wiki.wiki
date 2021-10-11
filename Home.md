@@ -1,6 +1,6 @@
 Welcome to the "Evolution of Windows"
 
-It doesn't have to be a link. We should just write the summary here!
+It doesn't have to be a link. We should write the summary here! So that when someone pens our wiki, he can see what it is about, not only links.
 
 
 [Table of Contents](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/table-of-contents)
