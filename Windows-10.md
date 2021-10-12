@@ -8,5 +8,8 @@ The privacy section now includes a diagnostic and feedback section, where you ca
 With all the changes and growth that users have seen over the years, it will be interesting to see what Microsoft decides to do in the future with Windows releases. The evolution of windows over the years has shown that they will continue to create updates to enhance user experience.
 
 
+[Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)
+
+
 
 [Contact Us](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/contact-us)
