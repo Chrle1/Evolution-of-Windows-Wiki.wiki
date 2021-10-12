@@ -6,3 +6,7 @@ The latest Windows version, Windows 10, was released in 2015 and is more popular
 The privacy section now includes a diagnostic and feedback section, where you can control the data Microsoft has grabbed, and it even lets you delete portions. In addition, Windows 10 runs more smoothly across a wider variety of computers and tablets, as this update fixed many bugs. 
 
 With all the changes and growth that users have seen over the years, it will be interesting to see what Microsoft decides to do in the future with Windows releases. The evolution of windows over the years has shown that they will continue to create updates to enhance user experience.
+
+
+
+[Contact Us](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/contact-us)
