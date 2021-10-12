@@ -12,6 +12,7 @@ With all the changes and growth that users have seen over the years, it will be 
 
 [Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)
 
+[Table of Contents](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/table-of-contents)
 
 
 [Contact Us](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/contact-us)
