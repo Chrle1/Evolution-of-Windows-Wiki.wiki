@@ -3,7 +3,7 @@
 
 <p align= "center"><img src=https://miro.medium.com/max/1400/1*nUuKi9iKgBNpJMoqblcXuw.png width= "1000px" height="400px"/></p>
 
-Welcome to the "Evolution of Windows"
+## Welcome to the "Evolution of Windows"
 
 Bill Gates and Paul Allen founded "Microsoft," a company that makes computer software, in Albuquerque, New Mexico, in 1975. Both founders were committed to their new company. Therefore Gates left Harvard University, and Allen quit his job as a programmer in Boston to buckle down on Microsoft. By the end of 1978, Microsoft sales had already hit over $1 million, and shortly after, the company relocated to Bellevue, Washington.
 
