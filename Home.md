@@ -1,7 +1,7 @@
 
 
 
-<p align= "center"><img src=https://miro.medium.com/max/1400/1*nUuKi9iKgBNpJMoqblcXuw.png width= "1000px" height="400px"/></p>
+<p align= "center"><img src=https://miro.medium.com/max/1400/1*nUuKi9iKgBNpJMoqblcXuw.png width= "2000px" height="600px"/></p>
 
 <img src="https://www.villages-news.com/wp-content/uploads/2018/10/Paul-Allen-and-Bill-Gates.jpg
  " alt="alt text" align="right" width=100>
