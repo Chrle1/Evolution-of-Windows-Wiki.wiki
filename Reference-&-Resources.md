@@ -1,6 +1,10 @@
-[How Did Windows Get Started](https://www.theguardian.com/technology/2014/oct/02/from-windows-1-to-windows-10-29-years-of-windows-evolution) - by: Samuel Gibbs
+**How Did Windows Get Started:**
 
-[Difference b/w windows 7 & windows 8](https://theydiffer.com/difference-between-windows-7-and-windows-8/) - by: Jashanpreet Singh
+  [Source 1](https://www.theguardian.com/technology/2014/oct/02/from-windows-1-to-windows-10-29-years-of-windows-evolution) 
+
+**Difference Between Windows 7 and Windows 8:** 
+
+  [Source 1](https://theydiffer.com/difference-between-windows-7-and-windows-8/) 
 
 **How Windows 95 changed the world:**
 
