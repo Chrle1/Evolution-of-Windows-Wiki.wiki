@@ -16,7 +16,7 @@
 To start and shut down your computer, you would use the same button. The taskbar was a feature that would let you see all the open tabs at the bottom of your screen, which was an important way for the users to keep track of what was running.
 	
 
-**2.	A true operating system**
+**2.	A proper operating system**
 
 Significant was the switch to 32-bit support, and you could also give files and folders 255 character names. Of course, Windows 95 was also significant for gaming, and it was a part of the reason why Microsoft was able to build a reputation as a gaming platform.
 
@@ -39,5 +39,5 @@ This feature gave users at home the option to have a customized setup for each p
 
 It meant that Windows could detect compatible hardware and install software automatically or by prompting you to put in a driver disk.
  
-   Today, after 26 years, no one uses Windows 95, but we can all agree that it was an operating system that changed the way normal people view computers. It was more simplified and accessible, suitable for multitasking, and helped you sync all your important files. 
+   Today, after 26 years, no one uses Windows 95, but we can all agree that it was an operating system that changed the way ordinary people view computers. It was more simplified and accessible, suitable for multitasking, and helped sync all your important files. 
 For more information, you can easily access our **[Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)**) page. 
