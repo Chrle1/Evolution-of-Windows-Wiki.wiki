@@ -1,19 +1,19 @@
-**How Did Windows Get Started:**
+## **How Did Windows Get Started:**
 
   [Source 1](https://www.theguardian.com/technology/2014/oct/02/from-windows-1-to-windows-10-29-years-of-windows-evolution) 
 
-**Difference Between Windows 7 and Windows 8:** 
+### **Difference Between Windows 7 and Windows 8:** 
 
   [Source 1](https://theydiffer.com/difference-between-windows-7-and-windows-8/) 
 
-**How Windows 95 changed the world:**
+###**How Windows 95 changed the world:**
 
  [Source 1](https://www.forbes.com/sites/ianmorris/2015/08/24/windows-95-changed-the-world/?sh=66d818e72ad3)
 
  [Source 2](https://en.wikipedia.org/wiki/Windows_95)
 
 
-**Windows 10:**
+####**Windows 10:**
 
  [Source 1]
 
