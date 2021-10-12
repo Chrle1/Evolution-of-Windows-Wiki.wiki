@@ -1,3 +1,5 @@
+<p align= "center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Windows_10_Logo.svg/476px-Windows_10_Logo.svg.png" width= "700px" height="300px"/></p> 
+
  The release of Windows 8, arguably one of Microsofts most unsuccessful releases, meant that Microsoft knew they would need to make some changes before the release of Windows 10. Windows 8 brought significant changes to the operating system's platform and users' experience on its platform. 
 
 
