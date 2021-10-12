@@ -7,7 +7,7 @@
 
 Bill Gates and Paul Allen founded "Microsoft," a company that makes computer software, in Albuquerque, New Mexico, in 1975. Both founders were committed to their new company. Therefore Gates left Harvard University, and Allen quit his job as a programmer in Boston to buckle down on Microsoft. By the end of 1978, Microsoft sales had already hit over $1 million, and shortly after, the company relocated to Bellevue, Washington.
 
-In 1985, Microsoft Microsoft introduced the world to a new operating system - Windows, a graphical user interface that included many features. Microsoft Windows continued to evolve in the following decades, releasing different versions such as Windows 95, Windows 7, Windows 8, and Windows 10.
+In 1985, Microsoft Microsoft introduced the world to a new operating system - Windows, a graphical user interface that included many features. Microsoft Windows continued to evolve in the following decades, releasing different versions such as Windows 95, Windows 7, Windows 8, and Windows 10
 
 [Table of Contents](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/table-of-contents)
 
