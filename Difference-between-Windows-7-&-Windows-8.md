@@ -28,4 +28,6 @@ In 2012 the company released Windows 8, which offered a start screen with applic
 
 [Contact Us](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/contact-us)
 
+[Table of Contents](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/table-of-contents)
+
 
