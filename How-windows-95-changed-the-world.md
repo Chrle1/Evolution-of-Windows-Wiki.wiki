@@ -42,5 +42,6 @@ It meant that Windows could detect compatible hardware and install software auto
    Today, after 26 years, no one uses Windows 95, but we can all agree that it was an operating system that changed the way ordinary people view computers. It was more simplified and accessible, suitable for multitasking, and helped sync all your important files. 
 For more information, you can easily access our **[Reference & Resources](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/Reference-&-Resources)**) page. 
 
+[Table of Contents](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/table-of-contents)
 
 [Contact Us](https://github.com/Chrle1/Evolution-of-Windows-Wiki/wiki/contact-us)
