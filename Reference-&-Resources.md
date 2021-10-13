@@ -5,6 +5,8 @@
 ### **Difference Between Windows 7 and Windows 8:** 
 
   [Source 1](https://theydiffer.com/difference-between-windows-7-and-windows-8/) 
+  
+  [Source 2](https://usabilitygeek.com/windows-8-vs-windows-7-speed-and-performance-testing/)
 
 ### **How Windows 95 changed the world:**
 
